@@ -1,0 +1,30 @@
+{
+  "name": "DayOrder — I MCA Gen AI-D",
+  "short_name": "DayOrder",
+  "description": "Timetable, Academic Calendar, Subjects, Syllabus, Marks & Attendance for I MCA Gen AI-D (SRMIST).",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#EEF2F6",
+  "theme_color": "#1E3A5F",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
